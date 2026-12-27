@@ -1,0 +1,25 @@
+[
+  {
+    "version": "1.0",
+    "changelog": [
+      "Rivet Six Motorworks MLO in Cypress Flats with two service bays, two paint booths and a private workshop.",
+      "Includes eight map doors, a door setup guide, native lighting and local site clearance. Server owners configure their own locks."
+    ],
+    "updateFiles": []
+  },
+  {
+    "version": "1.0.1",
+    "changelog": [
+      "Added two powered service shutters and automatic sliding reception glass. Operate the three vehicle gates from inside on foot.",
+      "Reworked the upper loading area and moved the upper gate control to the left side of the exit, inside the workshop.",
+      "Separated exterior streaming and collision, revised entrance visibility and added a distant roof model.",
+      "Requires OneSync in the main world. Remove other controllers for doors 01, 09 and 10. Replace the entire resource while offline."
+    ],
+    "updateFiles": [
+      "fxmanifest.lua",
+      "garage.lua",
+      "stream/",
+      "setup/ox_doorlock.md"
+    ]
+  }
+]
