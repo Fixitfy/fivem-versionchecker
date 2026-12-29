@@ -21,5 +21,26 @@
       "stream/",
       "setup/ox_doorlock.md"
     ]
+  },
+  {
+    "version": "1.0.2",
+    "changelog": [
+      "Refined exterior finishes and lettering, removed the numbered entrance signs and extended the visible range of workshop lighting.",
+      "Replace the resource while the server is offline. Door positions, controls and permissions are unchanged from 1.0.1."
+    ],
+    "updateFiles": [
+      "fxmanifest.lua",
+      "stream/sk_brew.ydr",
+      "stream/sk_bridge.ydr",
+      "stream/sk_court.ydr",
+      "stream/sk_front.ydr",
+      "stream/sk_hall.ydr",
+      "stream/sk_lab.ydr",
+      "stream/sk_salon.ydr",
+      "stream/sk_staff.ydr",
+      "stream/sk_subframe.ydr",
+      "stream/sk_viaduct.ydr",
+      "stream/sk_works.ydr"
+    ]
   }
 ]
